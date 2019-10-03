@@ -11,6 +11,8 @@ Go over all time based dialogue pop ups
 **Story**
 More about the AI program
 
+Password unlocked dialogue
+
 Branching dialogue endings - Are you done?
 >>-Confirm you've read everything
 >>-Asking about AI or the project
